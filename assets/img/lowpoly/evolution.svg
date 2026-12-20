@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-label="Low-poly evolution from Homo Sapiens to Homo Addictus">
+  <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#0369a1"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0abfc"/><stop offset="1" stop-color="#9333ea"/></linearGradient></defs>
+  <path d="M60 330 L250 300 L450 330 L650 300 L840 330 L840 360 L60 360 Z" fill="#052e16"/>
+  <g><!-- Homo Sapiens: upright, water drops -->
+    <polygon points="150,70 185,55 215,75 200,115 165,115" fill="url(#g1)"/>
+    <polygon points="158,115 208,115 220,210 195,215 182,160 168,215 145,210" fill="#0284c7"/>
+    <polygon points="165,115 145,185 160,195 182,140" fill="#38bdf8"/><polygon points="205,115 232,180 218,192 192,140" fill="#38bdf8"/>
+    <polygon points="165,212 182,160 190,212 176,300 158,300" fill="#075985"/><polygon points="190,212 205,212 222,300 204,300" fill="#0369a1"/>
+    <path d="M120 80c10 16 14 22 14 30a14 14 0 1 1-28 0c0-8 4-14 14-30z" fill="#22d3ee"/><path d="M250 105c8 13 11 18 11 24a11 11 0 1 1-22 0c0-6 3-11 11-24z" fill="#67e8f9"/>
+  </g>
+  <g fill="#e2e8f0"><path d="M360 180h180l-18 14H378z"/><path d="M430 150l70 30-70 14z"/></g>
+  <text x="450" y="205" text-anchor="middle" font-family="monospace" font-size="42" fill="#a3e635">50 + 5'</text>
+  <g><!-- Homo Addictus: hunched, magenta aura -->
+    <polygon points="655,95 695,80 720,105 705,140 665,135" fill="url(#g2)"/>
+    <polygon points="665,138 715,150 735,225 700,235 685,180 665,238 640,230" fill="#a21caf"/>
+    <polygon points="640,230 665,238 672,315 652,318" fill="#701a75"/><polygon points="700,235 735,225 752,312 730,318" fill="#86198f"/>
+    <polygon points="715,150 770,200 755,215 705,180" fill="#e879f9"/>
+    <path d="M770 110l5 14 14 5-14 5-5 14-5-14-14-5 14-5zM810 170l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#f0abfc"/>
+    <circle cx="690" cy="115" r="7" fill="#f5d0fe"/>
+  </g>
+</svg>

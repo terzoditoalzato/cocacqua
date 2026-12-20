@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">COCACQUA — Idratazione o Cocaina?</title>
+  <meta name="description" data-i18n-content="meta.description" content="COCACQUA: il primo Homo Sapiens tra idratazione e cocaina. Speedrun Edu% e Coca%, mappa procedurale, finali multipli.">
+  <meta name="theme-color" content="#05051a">
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top">
+        <img src="assets/img/logo.png" alt="" width="42" height="42">
+        <span>COCACQUA</span>
+      </a>
+      <nav class="main-nav" data-i18n-aria="nav.language" aria-label="Lingua / Language">
+        <a href="#concept" data-i18n="nav.concept">Concept</a>
+        <a href="#mechanics" data-i18n="nav.mechanics">Meccaniche</a>
+        <a href="#endings" data-i18n="nav.endings">Finali</a>
+        <a href="#ranking" data-i18n="nav.ranking">Ranking</a>
+        <a href="#download" data-i18n="nav.download">Download</a>
+      </nav>
+      <div class="lang-switch" role="group" data-i18n-aria="nav.language" aria-label="Lingua / Language">
+        <button type="button" data-lang="it" aria-pressed="true">IT</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <h1 class="chrome">COCACQUA</h1>
+      <p class="tagline" data-i18n="hero.tagline">* Idratazione o Cocaina? *</p>
+      <img class="hero-art" src="assets/img/lowpoly/hero.svg" width="1200" height="600" alt="">
+      <p class="lead" data-i18n="hero.lead"></p>
+      <div class="cta-row">
+        <a class="btn" href="#download" data-i18n="hero.cta_download">Download ora</a>
+        <a class="btn btn-ghost" href="#concept" data-i18n="hero.cta_discover">Scopri il gioco</a>
+      </div>
+    </div>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span data-i18n="marquee.item"></span><span data-i18n="marquee.item"></span>
+        <span data-i18n="marquee.item"></span><span data-i18n="marquee.item"></span>
+      </div>
+    </div>
+
+    <section id="concept" class="reveal">
+      <p class="kicker" data-i18n="concept.kicker">// 01 — il dilemma</p>
+      <h2 data-i18n="concept.title">Concept</h2>
+      <p class="section-intro" data-i18n="concept.p1"></p>
+      <div class="grid grid-2">
+        <div class="win">
+          <div class="win-bar"><span>README.TXT</span><span class="dots">_ □ X</span></div>
+          <div class="win-body">
+            <p data-i18n="concept.p2"></p>
+            <div class="stat"><div class="stat-row"><span data-i18n="stat.health">Salute</span><span>85%</span></div><div class="bar" style="--v:85%"><i></i></div></div>
+            <div class="stat"><div class="stat-row"><span data-i18n="stat.vigor">Vigore</span><span>70%</span></div><div class="bar" style="--v:70%"><i></i></div></div>
+            <div class="stat"><div class="stat-row"><span data-i18n="stat.bladder">Vescica</span><span>45%</span></div><div class="bar" style="--v:45%"><i></i></div></div>
+            <div class="stat"><div class="stat-row"><span data-i18n="stat.hydration">Idratazione</span><span>60%</span></div><div class="bar coca" style="--v:60%"><i></i></div></div>
+            <p><small data-i18n="stat.note"></small></p>
+          </div>
+        </div>
+        <div class="win">
+          <div class="win-bar"><span data-i18n="stat.title">Le statistiche del personaggio</span><span class="dots">_ □ X</span></div>
+          <div class="win-body">
+            <p data-i18n="concept.p1"></p>
+            <img class="evolution" src="assets/img/lowpoly/evolution.svg" width="900" height="360" alt="">
+            <p><small data-i18n="endings.evolution_caption"></small></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mechanics" class="reveal">
+      <p class="kicker" data-i18n="mechanics.kicker">// 02 — gameplay</p>
+      <h2 data-i18n="mechanics.title">Meccaniche</h2>
+      <p class="section-intro" data-i18n="mechanics.intro"></p>
+      <div class="grid grid-3">
+        <article class="win card"><div class="win-body">
+          <img class="pixel" src="assets/img/game/coca_plant.png" width="72" height="72" alt="">
+          <h3 data-i18n="mech.gather_t">Raccolta</h3><p data-i18n="mech.gather_p"></p>
+        </div></article>
+        <article class="win card"><div class="win-body">
+          <img class="pixel" src="assets/img/game/chamber_pot.png" width="72" height="72" alt="">
+          <h3 data-i18n="mech.water_t">Acqua e idratazione</h3><p data-i18n="mech.water_p"></p>
+        </div></article>
+        <article class="win card"><div class="win-body">
+          <img class="pixel" src="assets/img/game/press.png" width="72" height="72" alt="">
+          <h3 data-i18n="mech.process_t">Lavorazione</h3><p data-i18n="mech.process_p"></p>
+        </div></article>
+        <article class="win card"><div class="win-body">
+          <img class="pixel" src="assets/img/game/cauldron.png" width="72" height="72" alt="">
+          <h3 data-i18n="mech.effects_t">Effetti speciali</h3><p data-i18n="mech.effects_p"></p>
+        </div></article>
+        <article class="win card"><div class="win-body">
+          <img class="pixel" src="assets/img/game/cache_chest.png" width="72" height="72" alt="">
+          <h3 data-i18n="mech.tools_t">Strumenti e inventario</h3><p data-i18n="mech.tools_p"></p>
+        </div></article>
+        <article class="win card"><div class="win-body">
+          <img class="pixel" src="assets/img/game/fire.png" width="72" height="72" alt="">
+          <h3 data-i18n="mech.explore_t">Esplorazione</h3><p data-i18n="mech.explore_p"></p>
+        </div></article>
+      </div>
+    </section>
+
+    <section id="endings" class="reveal">
+      <p class="kicker" data-i18n="endings.kicker">// 03 — due speedrun</p>
+      <h2 data-i18n="endings.title">Finali</h2>
+      <p class="section-intro" data-i18n="endings.intro"></p>
+      <div class="grid grid-3">
+        <article class="win card"><div class="win-body">
+          <span class="badge">Edu%</span>
+          <h3 data-i18n="ending.edu_t">Edu% — Finale Educativo</h3>
+          <p data-i18n="ending.edu_p"></p>
+          <p><span class="badge" data-i18n="ending.edu_badge"></span></p>
+          <p><small data-i18n="ending.edu_req"></small></p>
+        </div></article>
+        <article class="win card"><div class="win-body">
+          <span class="badge">Coca%</span>
+          <h3 data-i18n="ending.coca_t">Coca% — Finale Alternativo</h3>
+          <p data-i18n="ending.coca_p"></p>
+          <p><span class="badge" data-i18n="ending.coca_badge"></span></p>
+          <p><small data-i18n="ending.coca_req"></small></p>
+        </div></article>
+        <article class="win card"><div class="win-body">
+          <span class="badge soon">100%</span>
+          <h3 data-i18n="ending.gameover_t">Game Over</h3>
+          <p data-i18n="ending.gameover_p"></p>
+        </div></article>
+      </div>
+    </section>
+
+    <section id="ranking" class="reveal">
+      <p class="kicker" data-i18n="ranking.kicker">// 04 — speedrun</p>
+      <h2 data-i18n="ranking.title">Ranking</h2>
+      <p class="section-intro" data-i18n="ranking.intro"></p>
+      <div class="win">
+        <div class="win-bar"><span data-i18n="ranking.window">TABELLONE — COCACQUA.EXE</span><span class="dots">_ □ X</span></div>
+        <div class="win-body">
+          <table class="ranks">
+            <thead><tr>
+              <th data-i18n="ranking.th_category">Categoria</th>
+              <th data-i18n="ranking.th_goal">Obiettivo</th>
+              <th data-i18n="ranking.th_status">Stato</th>
+            </tr></thead>
+            <tbody>
+              <tr><td>Edu%</td><td data-i18n="ranking.edu_goal">Idratazione al 100%</td><td data-i18n="ranking.status_local">Locale / offline</td></tr>
+              <tr><td>Coca%</td><td data-i18n="ranking.coca_goal">Evoluzione in Homo Addictus</td><td data-i18n="ranking.status_local">Locale / offline</td></tr>
+              <tr><td>Online</td><td data-i18n="ranking.global_note"></td><td><span class="badge soon" data-i18n="ranking.status_soon">Coming soon</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="reveal">
+      <p class="kicker" data-i18n="download.kicker">// 05 — gioca ora</p>
+      <h2 data-i18n="download.title">Download</h2>
+      <p class="section-intro" data-i18n="download.intro"></p>
+      <div class="win card download-panel"><div class="win-body">
+        <p class="platforms" data-i18n="download.platforms">Windows · Linux · macOS</p>
+        <p><a class="btn btn-coca" href="https://github.com/terzoditoalzato/cocacqua/releases/" target="_blank" rel="noopener" data-i18n="download.btn">Download GitHub Releases</a></p>
+        <p><small data-i18n="download.note"></small></p>
+      </div></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#top">
+        <img src="assets/img/logo.png" alt="" width="42" height="42">
+        <span>COCACQUA</span>
+      </a>
+      <small>
+        © <span id="year">2026</span> <span data-i18n="footer.note"></span><br>
+        <span data-i18n="footer.disclaimer"></span>
+      </small>
+      <a class="to-top" href="#top" data-i18n="footer.top">Torna su ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/locales/it.js"></script>
+  <script src="assets/js/locales/en.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+/* COCACQUA Y2K — design tokens */
+@font-face{font-family:"Orbitron";src:url("../fonts/orbitron-600.ttf") format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:"Orbitron";src:url("../fonts/orbitron-800.ttf") format("truetype");font-weight:800;font-display:swap}
+@font-face{font-family:"VT323";src:url("../fonts/vt323.ttf") format("truetype");font-weight:400;font-display:swap}
+:root{
+  --bg:#05051a; --bg2:#0b0b2e; --panel:#12123a; --panel2:#1a1a52;
+  --ink:#e8f4ff; --muted:#9db4d8;
+  --water:#22d3ee; --water2:#2563eb; --coca:#e879f9; --coca2:#9333ea; --acid:#a3e635;
+  --chrome:linear-gradient(180deg,#fff 0%,#bfe9ff 28%,#5b7fa6 48%,#eaf7ff 55%,#7dd3fc 78%,#fff 100%);
+  --win-hi:#f8fafc; --win-lo:#475569;
+  --font-display:"Orbitron",system-ui,sans-serif;
+  --font-pixel:"VT323",ui-monospace,monospace;
+  --font-body:system-ui,-apple-system,"Segoe UI",sans-serif;
+  --radius:10px; --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font-body);color:var(--ink);background:
+  radial-gradient(900px 500px at 50% -10%,#312e81 0%,transparent 60%),
+  radial-gradient(700px 400px at 90% 30%,#701a75 0%,transparent 55%),
+  linear-gradient(180deg,var(--bg2),var(--bg) 40%,#02020e);
+  min-height:100vh;overflow-x:hidden}
+::selection{background:var(--coca);color:#fff}
+a{color:var(--water)}
+img{max-width:100%}
+:focus-visible{outline:3px dotted var(--acid);outline-offset:3px}

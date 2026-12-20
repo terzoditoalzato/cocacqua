@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Low-poly landscape with river, lake and coca plants">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#312e81"/><stop offset=".55" stop-color="#0e7490"/><stop offset="1" stop-color="#155e75"/></linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#0369a1"/></linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0abfc"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#sky)"/>
+  <g fill="#fff"><circle cx="90" cy="60" r="3"/><circle cx="240" cy="110" r="2"/><circle cx="420" cy="50" r="3"/><circle cx="760" cy="70" r="2"/><circle cx="980" cy="120" r="3"/><circle cx="1110" cy="60" r="2"/><circle cx="600" cy="90" r="2"/><path d="M180 70l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="M1020 180l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
+  <circle cx="600" cy="245" r="105" fill="url(#sun)"/>
+  <path d="M500 220l45-55 55 30zM620 195l50-30 40 55zM540 285l60-40 50 40z" fill="#f5d0fe" opacity=".55"/>
+  <path d="M0 330 L180 210 L320 330 L470 200 L620 330 L770 215 L920 330 L1050 230 L1200 330 L1200 600 L0 600 Z" fill="#14532d"/>
+  <path d="M0 400 L220 300 L420 410 L650 295 L880 410 L1030 320 L1200 400 L1200 600 L0 600 Z" fill="#166534"/>
+  <path d="M120 600 L380 430 L470 430 L330 600 Z M480 470 L620 390 L700 420 L600 600 Z M760 600 L900 450 L990 470 L930 600 Z" fill="#052e16" opacity=".45"/>
+  <path d="M520 600 C560 520 640 500 680 430 C705 390 760 380 820 400 C760 450 720 470 700 520 C685 555 680 580 685 600 Z" fill="url(#river)"/>
+  <path d="M560 540 C600 500 660 490 700 460 L720 470 C680 515 625 535 590 560 Z" fill="#bae6fd" opacity=".8"/>
+  <ellipse cx="250" cy="510" rx="170" ry="42" fill="url(#river)"/>
+  <path d="M120 505l130-22-70 38z" fill="#e0f2fe" opacity=".7"/>
+  <g stroke="#052e16" stroke-width="5" stroke-linecap="round"><path d="M170 560V470M1030 570V480M1085 560V490"/></g>
+  <g fill="#22c55e"><path d="M170 470l-38-28 42 6 18-34 14 36 40-10-30 30z"/><path d="M1030 480l-36-26 40 6 16-32 14 34 38-10-28 28z"/><path d="M1085 490l-30-22 34 5 14-27 12 29 32-8-24 24z"/></g>
+  <g fill="#86efac"><ellipse cx="150" cy="452" rx="18" ry="8" transform="rotate(-25 150 452)"/><ellipse cx="192" cy="442" rx="18" ry="8" transform="rotate(20 192 442)"/><ellipse cx="1010" cy="462" rx="17" ry="8" transform="rotate(-20 1010 462)"/><ellipse cx="1052" cy="452" rx="17" ry="8" transform="rotate(25 1052 452)"/></g>
+  <path d="M0 585 L300 560 L600 585 L900 560 L1200 585 L1200 600 L0 600 Z" fill="#020617"/>
+</svg>

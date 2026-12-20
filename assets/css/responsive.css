@@ -1,0 +1,13 @@
+/* Responsive breakpoints */
+@media (max-width:900px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .site-header .wrap{justify-content:center}
+  .main-nav{margin-left:0;justify-content:center}
+}
+@media (max-width:600px){
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .main-nav a{font-size:1.05rem;padding:.1rem .45rem}
+  .hero{padding-top:1.4rem}
+  .btn{width:100%;text-align:center}
+  .cta-row .btn{flex:1 1 100%}
+}
